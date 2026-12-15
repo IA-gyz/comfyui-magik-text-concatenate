@@ -17,6 +17,12 @@ Shared behaviour:
 
 No extra dependencies.
 
+### Tests
+
+From this directory: `python -m unittest discover tests` (backend contracts,
+any Python ≥ 3.10, no ComfyUI needed) and `node tests/test_dynamic_prompts.mjs`
+(frontend serializer logic, Node ≥ 18).
+
 ### Merged pack
 
 `Magik Text 9x Concat` was previously published in its own repo, [comfyui-magik-text-9x-concat](https://github.com/IA-gyz/comfyui-magik-text-9x-concat), which is now deprecated. If both packs are installed, remove the old one; the node keeps its ID (`Magik_Text_9x_Concat`) and widgets, so existing workflows load unchanged.
